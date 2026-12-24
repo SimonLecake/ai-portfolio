@@ -4,7 +4,7 @@
 
 ## 中文
 
-本仓库是 SimonLecake 的个人 AI 应用作品集，汇总项目介绍与演示素材；四个项目的源码已分别设为 Public，可从首页直接访问。初次整理日期：2026-10-14；源码公开与导航更新：2026-10-15。
+本仓库是 SimonLecake 的个人 AI 应用作品集，汇总项目介绍与演示素材；四个项目均提供公开案例，其中三个项目的源码可从首页访问，JD Evaluation Calibrator 的完整实现保留在私有仓库。初次整理日期：2026-10-14；导航更新：2026-12-24。
 
 ### 公开内容
 
@@ -18,7 +18,7 @@
 
 | 内容 | 来源与解释 |
 | --- | --- |
-| 项目描述 | 根据作者四个项目的现有 README 与工程说明整理；对应源码仓库现已公开 |
+| 项目描述 | 根据作者四个项目的现有 README 与工程说明整理；其中三个项目的源码公开，JD 项目仅公开案例 |
 | JD 示例 | 人工编写的规则说明，不包含完整提示词、规则库或候选人资料 |
 | JD 历史一致率 | 原项目记录；样本量、原始数据和完整配置未公开，不能独立复现 |
 | ChatBI 图片 | ChatBI 项目已有的固定种子合成数据演示输出；股票名称用于实体映射，图表不是市场数据 |
@@ -44,12 +44,13 @@
 
 ### 源码公开与未分发内容
 
-以下四个仓库均为 Public，可直接浏览源码、README 与使用说明：
+以下三个仓库为 Public，可直接浏览源码、README 与使用说明：
 
-- [JD Evaluation Calibrator](https://github.com/SimonLecake/jd-rewrite-skill)：Skill 包、工作流、规则与配套文档。
 - [Bilibili Knowledge Assistant](https://github.com/SimonLecake/bilibili-knowledge-assistant)：视频与文档知识库应用。
 - [ChatBI Stock Assistant](https://github.com/SimonLecake/chatbi-stock-assistant)：分析工具、数据准备与演示代码。
 - [Steel Defect Inspection](https://github.com/SimonLecake/steel-defect-inspection)：检测工作台、引擎封装与工程说明。
+
+[JD Evaluation Calibrator](projects/jd-evaluation-calibrator.md) 提供公开案例；完整 Skill 包、提示词模板与规则库保留在私有仓库。
 
 作品集本身仍仅保存介绍与展示素材。真实业务样本、个人语料、本地行情数据库、Cookies、凭据、模型权重、训练数据和运行日志不随仓库分发；数据及模型准备方式以各项目说明为准。
 
@@ -57,11 +58,11 @@
 
 项目使用或集成了 Qwen-Agent、Gradio、FAISS、yt-dlp、FFmpeg、Pandas、Matplotlib、Statsmodels、SQLite、python-docx、Ultralytics / YOLO、PyTorch，以及相关模型服务。名称用于说明技术选型，不表示获得第三方背书。组件、模型和数据各自遵循其来源条款。
 
-本次更新将四个源码仓库设为 Public，没有为作品集或四个项目新增统一开源许可证。Public 表示源码可公开访问，不等同于已授予 MIT、Apache 等许可证下的复用权限。复用前应查看各项目许可与来源说明；钢铁质检项目尤其保留了[原始实战材料授权信息尚未完整附于仓库的说明](https://github.com/SimonLecake/steel-defect-inspection/blob/main/docs/provenance.md)，本次公开不重新授权第三方材料。
+作品集及四个项目未统一添加开源许可证。Public 表示源码可公开访问，不等同于已授予 MIT、Apache 等许可证下的复用权限。复用前应查看各项目许可与来源说明；钢铁质检项目尤其保留了[原始实战材料授权信息尚未完整附于仓库的说明](https://github.com/SimonLecake/steel-defect-inspection/blob/main/docs/provenance.md)，公开可见不重新授权第三方材料。
 
 ## English
 
-This is SimonLecake's public AI application portfolio, collecting project descriptions and demonstrations. All four source repositories are now Public and directly accessible from the home page. Initially prepared on 2026-10-14; source visibility and navigation updated on 2026-10-15.
+This is SimonLecake's public AI application portfolio, collecting project descriptions and demonstrations. All four projects have public case studies. Three source repositories are publicly accessible; the full implementation of JD Evaluation Calibrator remains private. Initially prepared on 2026-10-14; navigation updated on 2026-12-24.
 
 ### Published materials
 
@@ -75,7 +76,7 @@ This is SimonLecake's public AI application portfolio, collecting project descri
 
 | Material | Source and interpretation |
 | --- | --- |
-| Project descriptions | Adapted from the author's four projects and their engineering documentation; the corresponding source repositories are now Public |
+| Project descriptions | Adapted from the author's four projects and their engineering documentation; three projects have public source repositories, while JD is presented through its public case study |
 | JD examples | Manually written illustrations, excluding complete prompts, rule libraries and candidate records |
 | Historical JD agreement | A record from the original project; sample size, raw data and configuration are not public, preventing independent reproduction |
 | ChatBI images | Existing fixed-seed synthetic-data outputs; stock names illustrate entity mapping, not actual market data |
@@ -101,12 +102,13 @@ The stock recording uses its local dataset at recording time, separately from th
 
 ### Public source and excluded materials
 
-All four repositories are Public, with source code, READMEs and usage instructions available directly:
+The following three repositories are public, with source code, READMEs and usage instructions available directly:
 
-- [JD Evaluation Calibrator](https://github.com/SimonLecake/jd-rewrite-skill): Skill package, workflow, rules and supporting documentation.
 - [Bilibili Knowledge Assistant](https://github.com/SimonLecake/bilibili-knowledge-assistant): video and document knowledge-base application.
 - [ChatBI Stock Assistant](https://github.com/SimonLecake/chatbi-stock-assistant): analysis tools, data preparation and demo code.
 - [Steel Defect Inspection](https://github.com/SimonLecake/steel-defect-inspection): inspection workbench, engine wrappers and engineering documentation.
+
+[JD Evaluation Calibrator](projects/jd-evaluation-calibrator.en.md) has a public case study; its full Skill package, prompt templates and rule library remain private.
 
 The portfolio itself stores descriptions and presentation assets. Real business samples, personal corpora, local market databases, cookies, credentials, weights, training data and runtime logs are not distributed. Follow each project’s instructions to prepare data and models.
 
@@ -114,4 +116,4 @@ The portfolio itself stores descriptions and presentation assets. Real business 
 
 The projects use or integrate Qwen-Agent, Gradio, FAISS, yt-dlp, FFmpeg, Pandas, Matplotlib, Statsmodels, SQLite, python-docx, Ultralytics / YOLO, PyTorch and associated model services. Names identify technical choices and do not imply endorsement. Components, models and data remain subject to their respective terms.
 
-This update makes all four source repositories Public without adding a common open-source license to them or to the portfolio. Public visibility means source is accessible; it does not grant reuse permissions under a license such as MIT or Apache. Consult each project’s licensing and provenance notes before reuse. In particular, steel inspection retains its [notice about incomplete authorization information for the original learning materials](https://github.com/SimonLecake/steel-defect-inspection/blob/main/docs/provenance.md); this visibility change does not relicense third-party materials.
+No common open-source license has been added to the portfolio or the four projects. Public visibility means source is accessible; it does not grant reuse permissions under a license such as MIT or Apache. Consult each project’s licensing and provenance notes before reuse. In particular, steel inspection retains its [notice about incomplete authorization information for the original learning materials](https://github.com/SimonLecake/steel-defect-inspection/blob/main/docs/provenance.md); public visibility does not relicense third-party materials.
