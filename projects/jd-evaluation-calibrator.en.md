@@ -1,4 +1,4 @@
-[← Portfolio](../README_EN.md) · [简体中文](jd-evaluation-calibrator.md) · **English** · [Public source repository ↗](https://github.com/SimonLecake/jd-rewrite-skill)
+[← Portfolio](../README_EN.md) · [简体中文](jd-evaluation-calibrator.md) · **English** · **Source private**
 
 # JD Evaluation Calibrator
 
@@ -72,4 +72,4 @@ The central capability demonstrated here is translating tacit business judgment 
 
 ---
 
-The complete Skill, prompt templates and error-pattern library are available in the [public project repository](https://github.com/SimonLecake/jd-rewrite-skill). Real business samples and raw evaluation data are not distributed. This page retains the method overview and illustrative examples. [Publication scope](../PUBLICATION.md)
+The complete Skill, prompt templates and error-pattern library remain private. Real business samples and raw evaluation data are not distributed. This page retains the method overview and illustrative examples. [Publication scope](../PUBLICATION.md)
