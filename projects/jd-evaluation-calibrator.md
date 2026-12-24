@@ -1,4 +1,4 @@
-[← 作品集首页](../README.md) · **简体中文** · [English](jd-evaluation-calibrator.en.md) · [Public 源码仓库 ↗](https://github.com/SimonLecake/jd-rewrite-skill)
+[← 作品集首页](../README.md) · **简体中文** · [English](jd-evaluation-calibrator.en.md) · **源码私有**
 
 # JD Evaluation Calibrator
 
@@ -72,4 +72,4 @@ flowchart LR
 
 ---
 
-完整 Skill、提示词模板与误判规则库已在[项目仓库](https://github.com/SimonLecake/jd-rewrite-skill)公开；真实业务样本与原始评估数据未随仓库分发。本页保留方法概述与说明性示例。[展示范围](../PUBLICATION.md)
+完整 Skill、提示词模板与误判规则库保留在私有仓库；真实业务样本与原始评估数据不公开。本页保留方法概述与说明性示例。[展示范围](../PUBLICATION.md)
