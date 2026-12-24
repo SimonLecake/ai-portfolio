@@ -10,7 +10,7 @@ LLM 评估 · 检索增强生成 · 数据分析 Agent · 计算机视觉
 
 </div>
 
-**源码状态：四个项目均已设为 Public。点击下方仓库链接，即可查看源码、项目说明与使用方法。**
+**公开范围：四个项目均提供公开案例；其中三个项目的源码可公开浏览，JD Evaluation Calibrator 的完整实现保留在私有仓库。**
 
 ## 四个项目，四种应用场景
 
@@ -18,7 +18,7 @@ LLM 评估 · 检索增强生成 · 数据分析 Agent · 计算机视觉
 
 | 项目 | 解决什么问题 | 代表性设计 | 仓库与案例 |
 | --- | --- | --- | --- |
-| **[JD Evaluation Calibrator](https://github.com/SimonLecake/jd-rewrite-skill)** | 模型误读招聘要求，人工与 AI 判断不一致 | 17 类误判归纳、规则校准、样本回测 | [查看源码 →](https://github.com/SimonLecake/jd-rewrite-skill) · [案例](projects/jd-evaluation-calibrator.md) |
+| **[JD Evaluation Calibrator](projects/jd-evaluation-calibrator.md)** | 模型误读招聘要求，人工与 AI 判断不一致 | 17 类误判归纳、规则校准、样本回测 | [查看公开案例 →](projects/jd-evaluation-calibrator.md) · 源码私有 |
 | **[Bilibili Knowledge Assistant](https://github.com/SimonLecake/bilibili-knowledge-assistant)** | 视频和笔记难以积累、查找与综合使用 | 视频转写、文档入库、多查询 RAG 与排序融合 | [查看源码 →](https://github.com/SimonLecake/bilibili-knowledge-assistant) · [案例](projects/bilibili-knowledge-assistant.md) |
 | **[ChatBI Stock Assistant](https://github.com/SimonLecake/chatbi-stock-assistant)** | 一个数据问题需要手动写 SQL、算指标、画图 | 自然语言查询、三个分析工具、只读数据访问 | [查看源码 →](https://github.com/SimonLecake/chatbi-stock-assistant) · [案例](projects/chatbi-stock-assistant.md) |
 | **[Steel Defect Inspection](https://github.com/SimonLecake/steel-defect-inspection)** | 检测结果与人工复核、问题样本整理脱节 | YOLO / VLM 双路线、检测记录、审核与导出 | [查看源码 →](https://github.com/SimonLecake/steel-defect-inspection) · [案例](projects/steel-defect-inspection.md) |
@@ -49,8 +49,8 @@ JD 项目重点展示评估流程设计；Bilibili 与 ChatBI 展示应用实现
 
 ## 如何阅读与交流
 
-- **快速浏览：** 从上方项目表进入对应 Public 仓库，或阅读精简案例。
-- **技术评审：** 各项目 README 提供架构与使用说明；可直接浏览源码，案例页补充价值、取舍与验证范围。
+- **快速浏览：** 从上方项目表阅读精简案例，或进入三个公开源码仓库。
+- **技术评审：** 公开源码项目的 README 提供架构与使用说明；四篇案例均说明价值、取舍与验证范围。
 - **进一步交流：** 可通过简历或申请材料中的联系方式讨论实现细节或安排演示。
 
-本仓库汇总项目介绍、截图与演示，源码分别发布在上方四个 Public 仓库中；业务数据、个人语料、凭据及模型权重不随作品集分发。公开状态与使用许可分别说明：目前未统一添加开源许可证，复用时请查看各项目的许可与第三方来源说明。[公开范围与素材说明](PUBLICATION.md)
+本仓库汇总项目介绍、截图与演示，三个项目的源码分别发布在上方公开仓库中，JD Evaluation Calibrator 的源码未公开；业务数据、个人语料、凭据及模型权重不随作品集分发。公开状态与使用许可分别说明：目前未统一添加开源许可证，复用时请查看各项目的许可与第三方来源说明。[公开范围与素材说明](PUBLICATION.md)
